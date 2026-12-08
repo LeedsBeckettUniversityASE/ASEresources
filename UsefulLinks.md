@@ -1,15 +1,17 @@
 # Links to resources you will find helpful on ASE
 
 ## General Assignment Links
-**Ensure you have read, rearead and READ AGAIN BEFORE HANDING IN the assignmemnt specification on myBeckett.
+**Ensure you have read, rearead and READ AGAIN BEFORE HANDING IN the assignmemnt specification on myBeckett.**
 
-[ASE Support Material Repo](https://github.com/LeedsBeckettUniversityASE/SEsupportMaterial)
+[ASE Support Material Repo](https://github.com/LeedsBeckettUniversityASE/SEsupportMaterial) You are assessed on all the turotials and there is material on each here.
 
 [Recording your YouTube Demo.](https://github.com/LeedsBeckettUniversityASE/ASEresources/blob/main/Recording_A_YouTube_Demo.md)
 
 [University's Flexible Submission Policy](https://drive.google.com/file/d/108-9vWaaakjDZKFBI6SffSGaSzmYbNJk/view?usp=sharing)
 
 [University's Extenuating Circumstance Policy](https://www.leedsbeckett.ac.uk/student-information/exams-assessments-and-awards/mitigation-and-extenuating-circumstances/)
+
+[University's Academic Regulations, including late penalties (page 8)](https://www.leedsbeckett.ac.uk/-/media/files/our-university/academic-regulations/3-education-assessment/ar3_education_and_assessment.pdf)
 
 **Module Leaders cannot give out extensions, so don't ask** [You have to officially apply with evidence - follow this link](https://myhub.leedsbeckett.ac.uk/students/workflows/Detail/214)
 
