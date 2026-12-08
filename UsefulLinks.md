@@ -24,12 +24,10 @@
 
 [BOOSE Example Programs](https://github.com/dmullier/BOOSE-Docs/tree/main/BOOSEexamplePrograms) 
 
-[BOOSE Programming Language Guide](https://github.com/dmullier/BOOSE-Docs/blob/main/BOOSEguide.md)
-
 [BOOSE Exception source files](https://github.com/dmullier/BOOSE-Docs/tree/main/BOOSEExceptions)
 
 [BOOSE Interface source files](https://github.com/dmullier/BOOSE-Docs/tree/main/BOOSEInterfaces)
 
-[BOOSE Guide](https://github.com/dmullier/BOOSE-Docs/blob/main/BOOSEguide.md)
+[BOOSE Programming Language Guide](https://github.com/dmullier/BOOSE-Docs/blob/main/BOOSEguide.md)
 
 [BOOSE Quick Reference](https://github.com/dmullier/BOOSE-Docs/blob/main/BOOSEcheatSheet.md)
