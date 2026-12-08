@@ -20,7 +20,7 @@
 [Using GitHub for AI Programming](https://github.com/LeedsBeckettUniversityASE/SEsupportMaterial/blob/main/UsingGitHubWIthAI.md)
 
 ## Assignment 2 Links
-[BOOSE Documentation]([https://dmullier.github.io/BOOSE-Docs/](https://dmullier.github.io/BOOSE/))
+[BOOSE Documentation](https://dmullier.github.io/BOOSE-Docs/api/BOOSE.html)
 
 [BOOSE Example Programs](https://github.com/dmullier/BOOSE-Docs/tree/main/BOOSEexamplePrograms) 
 
@@ -29,3 +29,7 @@
 [BOOSE Exception source files](https://github.com/dmullier/BOOSE-Docs/tree/main/BOOSEExceptions)
 
 [BOOSE Interface source files](https://github.com/dmullier/BOOSE-Docs/tree/main/BOOSEInterfaces)
+
+[BOOSE Guide](https://github.com/dmullier/BOOSE-Docs/blob/main/BOOSEguide.md)
+
+[BOOSE Quick Reference](https://github.com/dmullier/BOOSE-Docs/blob/main/BOOSEcheatSheet.md)
