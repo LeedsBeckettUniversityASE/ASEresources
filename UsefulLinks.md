@@ -11,7 +11,8 @@
 
 [University's Extenuating Circumstance Policy](https://www.leedsbeckett.ac.uk/student-information/exams-assessments-and-awards/mitigation-and-extenuating-circumstances/)
 
-**Module Leaders cannot give out extensions, so don't ask**
+**Module Leaders cannot give out extensions, so don't ask** [You have to officially apply with evidence - follow this link](https://myhub.leedsbeckett.ac.uk/students/workflows/Detail/214)
+
 ## Assignment 1 Links
 [AI Programming Tutorial to follow for your assignment](https://github.com/LeedsBeckettUniversityASE/SEsupportMaterial/blob/main/VisualStudioAIprogramming.md). 
 
