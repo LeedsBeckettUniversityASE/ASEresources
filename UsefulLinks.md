@@ -36,3 +36,5 @@
 [BOOSE Quick Reference](https://github.com/dmullier/BOOSE-Docs/blob/main/BOOSEcheatSheet.md)
 
 [Help Video 1 - My Example Program, going through each section of the assignment](https://leedsbeckettreplay.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=dc0fb883-54d2-4462-9f5f-b51b00a56f64)
+
+[Help Video 2 - Motivational speech, interfaces, going through the form](https://leedsbeckettreplay.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7849117b-3690-4bbb-962e-b52200ad5b63)
